@@ -1867,3 +1867,87 @@ textarea:focus{
     padding:28px 18px 10px!important;
   }
 }
+
+
+/* PSA Consultancy Repositioning — Dec 2026 */
+.psa-consultancy{background:#f7f7f5;color:#28303d}
+.consultancy-hero{background:linear-gradient(135deg,#142033 0%,#25324a 60%,#8c7a54 140%);color:#fff;padding:88px 0 72px}
+.consultancy-hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:54px;align-items:center}
+.consultancy-hero-copy h1{font-size:clamp(48px,6.5vw,82px);line-height:.98;letter-spacing:-.045em;max-width:900px;margin:12px 0 24px;color:#fff}
+.consultancy-hero-copy>p{font-size:19px;line-height:1.75;max-width:780px;color:rgba(255,255,255,.82)}
+.consultancy-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.consultancy-ghost{border:1px solid rgba(255,255,255,.35)!important;color:#fff!important;background:transparent!important}
+.consultancy-proof{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.consultancy-proof span{font-size:12px;font-weight:800;letter-spacing:.04em;padding:9px 12px;border:1px solid rgba(255,255,255,.17);border-radius:999px;background:rgba(255,255,255,.06)}
+.consultancy-hero-visual{display:flex;justify-content:flex-end}
+.consultancy-visual-card{width:min(100%,390px);padding:34px;border:1px solid rgba(255,255,255,.16);border-radius:28px;background:rgba(255,255,255,.08);backdrop-filter:blur(12px);box-shadow:0 26px 60px rgba(0,0,0,.2)}
+.consultancy-visual-card small{display:block;color:#d4b673;font-weight:900;letter-spacing:.13em;margin-bottom:26px}
+.consultancy-visual-card strong{display:block;font-size:38px;line-height:1.1}
+.consultancy-visual-card>span{display:block;font-size:28px;color:#d4b673;margin:11px 0}
+.consultancy-visual-card p{margin:24px 0 0;color:rgba(255,255,255,.72);line-height:1.6}
+.consultancy-section{padding:92px 0;background:#fff}
+.consultancy-section.light-grey{background:#f2f2ef}
+.consultancy-two-col{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.consultancy-two-col.align-start{align-items:start}
+.consultancy-copy p{font-size:17px;line-height:1.75;margin:0 0 18px}
+.thai-note{padding:18px 20px;border-left:3px solid #c6a75e;background:#fff;border-radius:0 14px 14px 0}
+.market-entry-pair{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:36px}
+.market-entry-card{border:1px solid #deded9;border-radius:24px;padding:34px;background:#fff;box-shadow:0 14px 36px rgba(24,33,51,.06)}
+.market-entry-card small{color:#a78338;font-weight:900;letter-spacing:.1em}
+.market-entry-card h3{font-size:30px;color:#17233b;margin:12px 0}
+.market-entry-card p,.market-entry-card li{font-size:15px;line-height:1.65}
+.market-entry-card ul{padding-left:20px;margin:20px 0 24px}
+.consultancy-service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
+.consultancy-service-grid article{background:#fff;border:1px solid #dfdfdb;border-radius:20px;padding:26px;box-shadow:0 10px 28px rgba(24,33,51,.045)}
+.consultancy-service-grid span{display:inline-block;color:#a78338;font-size:13px;font-weight:900;letter-spacing:.08em}
+.consultancy-service-grid h3{font-size:21px;color:#17233b;margin:11px 0 9px}
+.consultancy-service-grid p{font-size:14px;line-height:1.65}
+.partnership-list{display:grid;gap:2px}
+.partnership-list div{padding:22px 0;border-top:1px solid #d9d9d4}
+.partnership-list b,.partnership-list span{display:block}
+.partnership-list b{font-size:18px;color:#17233b;margin-bottom:5px}
+.partnership-list span{font-size:14px;line-height:1.6;color:#66707e}
+.international-positioning{background:#17233b!important;color:#fff}
+.international-positioning .section-title{color:#fff!important}
+.international-positioning .section-kicker{color:#d4b673!important}
+.international-positioning p{color:rgba(255,255,255,.78)}
+.initiative-section{padding:72px 0;background:#e9e7df}
+.initiative-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.initiative-grid h2{font-size:42px;line-height:1.08;color:#17233b;margin:10px 0 16px}
+.initiative-grid p{font-size:17px;line-height:1.7;max-width:750px}
+.initiative-points{display:grid;gap:12px}
+.initiative-points span{padding:16px 18px;background:#fff;border:1px solid #d8d4c9;border-radius:14px;color:#25324a;font-weight:750}
+.consultancy-cta{padding:70px 0;background:#17233b;color:#fff}
+.consultancy-cta-inner{display:flex;align-items:center;justify-content:space-between;gap:32px}
+.consultancy-cta small{color:#d4b673;font-weight:900;letter-spacing:.12em}
+.consultancy-cta h2{font-size:42px;line-height:1.08;color:#fff;margin:8px 0 12px}
+.consultancy-cta p{color:rgba(255,255,255,.76);max-width:760px}
+.psa-consultancy .btn-primary{background:#b3924a!important;border-color:#b3924a!important;color:#fff!important}
+.psa-consultancy .section-kicker{color:#a78338!important}
+.psa-consultancy .section-title{color:#17233b}
+.psa-consultancy .travel-header{border-bottom:1px solid rgba(23,35,59,.08)}
+.psa-consultancy .brandmark-v2{background:#17233b!important}
+.psa-consultancy .navcta-v2{background:#17233b!important;color:#fff!important}
+@media(max-width:900px){
+  .consultancy-hero-grid,.consultancy-two-col,.initiative-grid{grid-template-columns:1fr}
+  .consultancy-hero-visual{justify-content:flex-start}
+  .market-entry-pair{grid-template-columns:1fr}
+  .consultancy-service-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+  .consultancy-hero{padding:62px 0 48px}
+  .consultancy-hero-grid{gap:32px}
+  .consultancy-hero-copy h1{font-size:44px}
+  .consultancy-hero-copy>p{font-size:16px}
+  .consultancy-actions{display:grid}
+  .consultancy-actions .btn{width:100%;justify-content:center}
+  .consultancy-visual-card{padding:24px}
+  .consultancy-section{padding:58px 0}
+  .consultancy-two-col{gap:28px}
+  .market-entry-card{padding:24px}
+  .consultancy-service-grid{grid-template-columns:1fr}
+  .initiative-section{padding:52px 0}
+  .initiative-grid h2,.consultancy-cta h2{font-size:32px}
+  .consultancy-cta-inner{display:block}
+  .consultancy-cta .btn{width:100%;justify-content:center;margin-top:20px}
+}
