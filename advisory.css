@@ -1,0 +1,27 @@
+/* Formal advisory design */
+.psa-consultancy{background:#f5f5f4;color:#26313d;font-family:Arial, sans-serif}
+.psa-consultancy .utility-bar{background:#182638!important;color:#fff!important}
+.psa-consultancy .header{background:white!important;box-shadow:none!important}
+.psa-consultancy .brandmark{border-radius:0!important;background:#182638!important}
+.psa-consultancy .brandtext,.psa-consultancy .navlinks a{color:#182638!important}
+.psa-consultancy .consultancy-hero{background:#182638!important;padding:85px 0!important}
+.psa-consultancy .consultancy-hero-visual{min-height:350px;background:linear-gradient(0deg,rgba(18,32,49,.45),rgba(18,32,49,.15)),url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1200&q=85') center/cover;align-items:flex-end}
+.psa-consultancy .consultancy-visual-card{background:rgba(24,38,56,.88)!important;border:0;border-radius:0;box-shadow:none;width:auto;margin:24px;padding:24px}
+.psa-consultancy .consultancy-visual-card strong{font-size:30px;color:white}
+.psa-consultancy .consultancy-hero-copy h1{font-size:clamp(40px,5vw,68px);font-weight:600;line-height:1.08;letter-spacing:-.035em}
+.psa-consultancy .consultancy-proof span{border-radius:0;background:transparent}
+.psa-consultancy .section-kicker{color:#80652f!important}
+.psa-consultancy .consultancy-hero .section-kicker,.psa-consultancy .international-positioning .section-kicker,.psa-consultancy .why-psa-card .section-kicker{color:#e1c58a!important}
+.psa-consultancy .btn,.psa-consultancy .navcta{border-radius:2px!important}
+.psa-consultancy .btn-primary{background:#80652f!important;border-color:#80652f!important;color:white!important}
+.psa-consultancy .market-entry-card,.psa-consultancy .consultancy-service-grid article,.psa-consultancy .contact-card,.psa-consultancy .credibility-founder,.psa-consultancy .why-psa-card{border-radius:2px!important;box-shadow:none!important;border:1px solid #d8dcdf!important}
+.psa-consultancy .market-entry-card{border-top:3px solid #80652f!important}
+.psa-consultancy .consultancy-service-grid article{border-top:2px solid #80652f!important}
+.psa-consultancy .consultancy-section.light-grey,.psa-consultancy .page-hero{background:#f1f2f2!important}
+.psa-consultancy .page-hero h1,.psa-consultancy .page-hero p,.psa-consultancy .page-hero .breadcrumb{color:#182638!important}
+.psa-consultancy .check i{background:#80652f!important;color:white!important}
+.psa-consultancy .why-psa-card,.psa-consultancy .footer,.psa-consultancy .registration-strip{background:#182638!important}
+.psa-consultancy .why-psa-card h3{color:white!important}
+.psa-consultancy .initiative-points span{border-radius:0}
+.psa-consultancy .thai-note{border-radius:0}
+@media(max-width:640px){.psa-consultancy .consultancy-hero{padding:48px 0!important}.psa-consultancy .consultancy-hero-visual{min-height:230px}.psa-consultancy .consultancy-hero-copy h1{font-size:40px}.psa-consultancy .consultancy-visual-card{margin:12px}.psa-consultancy .market-entry-card{padding:22px}}
